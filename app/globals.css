@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0a0a0f;
+  --surface: #13131a;
+  --surface2: #1c1c26;
+  --accent: #c8ff57;
+  --accent2: #7c5cff;
+  --muted: #888899;
+}
+
+* { box-sizing: border-box; }
+body { background: var(--bg); color: #f0f0f5; font-family: system-ui, -apple-system, sans-serif; }
